@@ -1,1 +1,1 @@
-Welcome to the Exen-Guide wiki!
+## [Default Commands]{}
