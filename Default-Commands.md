@@ -1,5 +1,7 @@
 ## Default Commands
 
+/jobs browse - Choose your jobs as a fellow Minecrafter on Exen
+
 /shop - In-game server shop
 
 /enchant - In-Game enchanting GUI. Every enchantment costs 3 lapis as well as money and XP.
