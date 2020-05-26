@@ -1,3 +1,5 @@
+/tf help - Help menu
+
 /tf shop - Buy flight time
 
 /tf - Turn on and off fly
